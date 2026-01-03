@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorteador de Números</title>
+    <link rel="stylesheet" href="./styles/index.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎲 Sorteador de Números</h1>
+        <p class="subtitle">Sorteie números aleatórios de forma rápida e fácil</p>
+    </header>
+
+    <div class="card">
+      <section class="info-section">
+        <h2>Como funciona?</h2>
+          <p>
+            Defina quantos números deseja sortear, escolha o intervalo (valor mínimo e máximo) 
+            e clique em "Sortear". Você também pode ativar a opção para não repetir números 
+            no sorteio, garantindo que cada número apareça apenas uma vez.
+          </p>
+      </section>
+
+      <form id="sorteioForm">
+        <div class="form-group">
+          <label for="quantidade">Quantidade de números a sortear:</label>
+            <input type="number" id="quantidade" min="1" placeholder="Ex: 6">
+        </div>
+
+        <div class="form-group">
+          <label for="minimo">Valor mínimo:</label>
+            <input type="number" id="minimo" placeholder="Ex: 1">
+        </div>
+
+        <div class="form-group">
+          <label for="maximo">Valor máximo:</label>
+            <input type="number" id="maximo" placeholder="Ex: 60">
+        </div>
+
+        <div class="form-group">
+          <div class="checkbox-group">
+            <input type="checkbox" id="naoRepetir" checked>
+              <label for="naoRepetir">Não repetir números</label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-sortear">🎯 Sortear Números</button>
+      </form>
+
+      <div id="errorMessage" class="error-message"></div>
+    </div>
+
+    <section id="resultadoSection" class="card resultado-section">
+      <div class="resultado-header">
+        <h2>🎉 Números Sorteados</h2>
+      </div>
+
+      <div id="numerosContainer" class="numeros-container"></div>
+    </section>
+  </div>
+    <script src="script.js"></script>
+</body>
+</html>

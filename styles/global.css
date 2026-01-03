@@ -1,0 +1,72 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Cores principais */
+  --cor-primaria: #667eea;
+  --cor-secundaria: #764ba2;
+  --cor-branco: #ffffff;
+  --cor-texto-escuro: #333333;
+  --cor-texto-medio: #555555;
+    
+  /* Cores de fundo */
+  --cor-fundo-claro: #f8f9ff;
+  --cor-fundo-erro: #fee;
+    
+  /* Cores de borda */
+  --cor-borda-padrao: #e0e0e0;
+  --cor-borda-erro: #f44336;
+  --cor-erro-texto: #c62828;
+    
+  /* Espaçamentos */
+  --espacamento-xs: 8px;
+  --espacamento-sm: 10px;
+  --espacamento-md: 15px;
+  --espacamento-lg: 20px;
+  --espacamento-xl: 30px;
+    
+  /* Border radius */
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 15px;
+    
+  /* Fontes */
+  --fonte-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  --texto-base: 1rem;
+  --texto-lg: 1.1rem;
+  --texto-xl: 1.2rem;
+  --texto-2xl: 1.3rem;
+  --texto-3xl: 1.5rem;
+  --texto-4xl: 2.5rem;
+    
+  /* Sombras */
+  --sombra-card: 0 10px 30px rgba(0, 0, 0, 0.3);
+  --sombra-numero: 0 4px 10px rgba(102, 126, 234, 0.3);
+  --sombra-botao-hover: 0 5px 15px rgba(102, 126, 234, 0.4);
+  --sombra-texto: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    
+  /* Tamanhos */
+  --container-max-width: 800px;
+  --checkbox-size: 20px;
+  --input-padding: 12px;
+  --botao-padding: 15px;
+  --card-padding: 30px;
+    
+  /* Transições */
+  --transicao-rapida: 0.2s;
+  --transicao-media: 0.3s;
+  --transicao-lenta: 0.5s;
+}
+
+
+body {
+  font-family: var(--fonte-principal);
+  background: linear-gradient(135deg, var(--cor-primaria) 0%, var(--cor-secundaria) 100%);
+  min-height: 100vh;
+  padding: var(--espacamento-lg);
+  color: var(--cor-texto-escuro);
+}
